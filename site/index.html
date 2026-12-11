@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Counter Productions | Wholesale Laminate Countertops</title>
-<meta name="description" content="Counter Productions makes wholesale laminate countertops, post-form and custom, for builders, remodelers, cabinet dealers and property managers.">
+<meta name="description" content="Counter Productions specializes in laminate countertops from Wilsonart and Formica: thousands of choices, 5–7 business day lead times, and tear-out and install in as little as 2–4 hours.">
 <style>
   :root {
     --bg:#faf9f6; --ink:#22211f; --muted:#6f6b64; --line:#e7e3dc; --accent:#4a5a52; --stone:#e9e5dd;
@@ -73,6 +73,21 @@
   .profiles h3 { margin:0 0 4px; font-size:16px; }
   .profiles p { margin:0; color:var(--muted); font-size:14px; }
 
+  .then-now { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-bottom:56px; }
+  .then-now > div { border-radius:8px; padding:30px 30px 26px; }
+  .then-now .then { background:#efece6; color:var(--muted); }
+  .then-now .now { background:var(--ink); color:#f3f1ec; }
+  .then-now h3 { margin:0 0 14px; font-family:var(--serif); font-weight:400; font-size:24px; }
+  .then-now .now h3 { color:#fff; }
+  .then-now ul { margin:0; padding-left:18px; }
+  .then-now li { margin:6px 0; }
+  .compare { width:100%; border-collapse:collapse; font-size:15px; }
+  .compare th, .compare td { text-align:left; padding:14px 16px; border-bottom:1px solid var(--line); }
+  .compare th { font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); font-weight:600; }
+  .compare td:first-child { font-weight:600; }
+  .compare .us { background:#eef1ee; }
+  .compare-note { color:var(--muted); font-size:14px; margin-top:14px; }
+
   .split { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start; }
   .who { list-style:none; padding:0; margin:0; border-top:1px solid var(--line); }
   .who li { padding:20px 0; border-bottom:1px solid var(--line); display:grid; grid-template-columns:44px 1fr; gap:16px; }
@@ -106,6 +121,8 @@
     .hero { padding:56px 0; }
     .stats { grid-template-columns:repeat(2,1fr); }
     .materials, .profiles { grid-template-columns:1fr 1fr; }
+    .then-now { grid-template-columns:1fr; }
+    .compare th:nth-child(3), .compare td:nth-child(3) { display:none; }
     .steps { grid-template-columns:1fr 1fr; }
     .head { flex-direction:column; align-items:start; }
     section { padding:64px 0; }
@@ -120,7 +137,8 @@
   <div class="wrap nav">
     <a class="logo" href="#">Counter <span>Productions</span></a>
     <nav>
-      <a href="#materials">Materials</a>
+      <a href="#why">Why laminate</a>
+      <a href="#materials">Products</a>
       <a href="#trade">For the trade</a>
       <a href="#process">Process</a>
       <a class="btn" href="#contact">Request pricing</a>
@@ -133,7 +151,7 @@
     <div>
       <div class="eyebrow">Wholesale laminate countertops</div>
       <h1>Laminate countertops, built to order.</h1>
-      <p>Counter Productions makes post-form and custom laminate tops for builders, remodelers, cabinet dealers and property managers. Hundreds of colors, cut to size and ready to install, with <span class="ph">fast lead times across the [service region]</span>.</p>
+      <p>Counter Productions makes post-form and custom laminate tops for builders, remodelers, cabinet dealers and property managers. Thousands of Wilsonart and Formica choices, ready in 5–7 business days, and tear-out and install usually done in 2–4 hours.</p>
       <div class="ctas">
         <a class="btn" href="#contact">Request a price sheet</a>
         <a class="btn ghost" href="#materials">See the options</a>
@@ -144,18 +162,51 @@
 
   <div class="wrap">
     <div class="stats">
-      <div><b class="ph">150+</b><small>Laminate colors</small></div>
-      <div><b class="ph">4–12 ft</b><small>Post-form lengths</small></div>
-      <div><b class="ph">5 days</b><small>Typical lead time</small></div>
+      <div><b>1,000s</b><small>Laminate choices</small></div>
+      <div><b>5–7 days</b><small>Typical lead time</small></div>
+      <div><b>2–4 hrs</b><small>Tear-out &amp; install</small></div>
       <div><b class="ph">15 yrs</b><small>In business</small></div>
     </div>
   </div>
 
-  <section id="materials">
+  <section id="why">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="eyebrow">Why laminate</div><h2>This isn't your parents' laminate.</h2></div>
+        <p>Laminate had a reputation for a reason: thin colors, dark seams and a plastic look. Today's laminate is a different product, and it stands up to any other countertop material. Often it's the better choice.</p>
+      </div>
+      <div class="then-now">
+        <div class="then"><h3>Then</h3><ul>
+          <li>A handful of flat, dated colors</li>
+          <li>Obvious seams and dark brown edges</li>
+          <li>Looked like plastic, and everyone could tell</li>
+        </ul></div>
+        <div class="now"><h3>Now</h3><ul>
+          <li>Thousands of designs, with high-definition stone and wood prints that are hard to tell from the real thing</li>
+          <li>Textured and matte finishes you can feel</li>
+          <li>Clean edge profiles with no dark line</li>
+          <li>Tough, stain-resistant surfaces that never need sealing</li>
+        </ul></div>
+      </div>
+      <table class="compare">
+        <thead><tr><th></th><th class="us">Laminate</th><th>Granite</th><th>Quartz</th></tr></thead>
+        <tbody>
+          <tr><td>Ready in</td><td class="us">5–7 business days</td><td>Typically weeks</td><td>Typically weeks</td></tr>
+          <tr><td>Tear-out &amp; install</td><td class="us">2–4 hours, most of the time</td><td>Usually a full day or more</td><td>Usually a full day or more</td></tr>
+          <tr><td>Choices</td><td class="us">Thousands</td><td>Limited by what's quarried</td><td>Hundreds</td></tr>
+          <tr><td>Sealing</td><td class="us">Never</td><td>Periodically</td><td>Never</td></tr>
+          <tr><td>Cost</td><td class="us">A fraction of stone</td><td>Higher</td><td>Higher</td></tr>
+        </tbody>
+      </table>
+      <p class="compare-note">Like any countertop, use trivets for hot pans and a cutting board for knives.</p>
+    </div>
+  </section>
+
+  <section id="materials" class="band">
     <div class="wrap">
       <div class="head">
         <div><div class="eyebrow">Products</div><h2>What we make</h2></div>
-        <p>High-pressure laminate over a moisture-resistant core: durable, easy to clean and a fraction of the cost of stone. <span class="ph">Confirm brands carried (e.g. Wilsonart, Formica, Pionite) and real lead times.</span></p>
+        <p>Laminate is our specialty. We carry the full Wilsonart and Formica lines, so you can choose from thousands of colors, patterns and finishes.</p>
       </div>
       <div class="materials">
         <div class="mat"><div class="swatch s-stonelook"></div><h3>Post-form tops</h3><p>One-piece tops with a rolled front edge and coved backsplash. Stocked in standard depths and lengths, cut and mitered to your layout.</p></div>
@@ -174,7 +225,7 @@
     </div>
   </section>
 
-  <section id="trade" class="band">
+  <section id="trade">
     <div class="wrap split">
       <div>
         <div class="eyebrow">For the trade</div>
@@ -191,19 +242,19 @@
     </div>
   </section>
 
-  <section id="process">
+  <section id="process" class="band">
     <div class="wrap">
-      <div class="head"><div><div class="eyebrow">How it works</div><h2>From measurements to install-ready</h2></div></div>
+      <div class="head"><div><div class="eyebrow">How it works</div><h2>From pick to installed in about a week</h2></div></div>
       <div class="steps">
         <div><h3>Pick</h3><p>Choose a color, finish and edge from our sample chips or catalog.</p></div>
         <div><h3>Measure</h3><p>Send a sketch or cabinet layout with lengths, depths and sink locations.</p></div>
-        <div><h3>Build</h3><p>We cut, miter, cap and cut sink holes in the shop.</p></div>
-        <div><h3>Deliver</h3><p>Scheduled delivery to your job site, or pick up from our shop.</p></div>
+        <div><h3>Build</h3><p>We cut, miter, cap and cut sink holes in the shop. Typical lead time is 5–7 business days.</p></div>
+        <div><h3>Install</h3><p>We tear out the old top and install the new one, usually in 2–4 hours. Or pick up from our shop.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="band">
+  <section id="contact">
     <div class="wrap contact">
       <div>
         <div class="eyebrow">Contact</div>
@@ -229,7 +280,7 @@
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Counter Productions</span><span class="ph">Wholesale only · Licensed &amp; insured</span></div>
+  <div class="wrap"><span>© 2026 Counter Productions</span><span>Wilsonart &amp; Formica laminate specialists · <span class="ph">Licensed &amp; insured</span></span></div>
 </footer>
 </body>
 </html>
