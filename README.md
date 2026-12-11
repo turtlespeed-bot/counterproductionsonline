@@ -15,5 +15,6 @@ build output directory `site`, production branch `main`. Custom domain
 ## Design
 
 Option A (clean, light, minimal) was picked from three drafts and is the homepage,
+focused on laminate countertops (post-form and custom),
 `site/index.html`. Text highlighted yellow (class `ph`) is placeholder content
 waiting on real details: search for `class="ph"` to list what's still missing.
