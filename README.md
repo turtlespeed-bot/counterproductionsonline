@@ -5,9 +5,12 @@ Website for **Counter Productions**, a countertop wholesaler, served at
 
 ## How it deploys
 
-Everything in `site/` is published by GitHub Pages
-(`.github/workflows/pages.yml`) on every push to `main`. `site/CNAME` sets the
-custom domain.
+Plain HTML and CSS, no build step. Cloudflare Pages serves `site/` and
+redeploys on every push to `main` (same setup as automata-woodworks.com).
+
+**Cloudflare Pages settings:** framework preset None, build command empty,
+build output directory `site`, production branch `main`. Custom domain
+`counterproductionsonline.com` is added under the Pages project's Custom domains.
 
 ## Draft designs
 
