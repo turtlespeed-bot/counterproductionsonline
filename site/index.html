@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counter Productions — Design options</title>
+<meta name="robots" content="noindex">
+<style>
+  :root { --ink:#1d1d1b; --muted:#6b6862; --line:#e4e0d8; --bg:#f7f5f1; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1100px; margin:0 auto; padding:56px 24px 80px; }
+  h1 { font-size:clamp(28px,4vw,40px); margin:0 0 8px; letter-spacing:-.01em; }
+  p.lead { color:var(--muted); max-width:640px; line-height:1.6; margin:0 0 40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; }
+  a.card { display:block; text-decoration:none; color:inherit; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; transition:transform .15s, box-shadow .15s; }
+  a.card:hover { transform:translateY(-3px); box-shadow:0 12px 30px rgba(0,0,0,.08); }
+  .thumb { height:190px; display:flex; align-items:flex-end; padding:18px; font-weight:700; font-size:22px; }
+  .t1 { background:linear-gradient(135deg,#efece6,#d9d4ca); color:#2b2a27; font-family:Georgia,serif; font-weight:400; }
+  .t2 { background:#141414; color:#ff7a1a; font-family:Impact,"Arial Narrow",sans-serif; text-transform:uppercase; letter-spacing:.04em; }
+  .t3 { background:radial-gradient(circle at 30% 20%,#fff 0,#f1ece4 40%,#d8cbb8 100%); color:#3a2f25; font-family:"Palatino Linotype",Palatino,Georgia,serif; font-style:italic; font-weight:400; }
+  .body { padding:18px 20px 22px; }
+  .body h2 { margin:0 0 6px; font-size:18px; }
+  .body p { margin:0; color:var(--muted); line-height:1.55; font-size:15px; }
+  .note { margin-top:40px; padding:16px 18px; border-left:4px solid #e0b100; background:#fff8db; border-radius:6px; font-size:15px; line-height:1.55; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Counter Productions — website options</h1>
+  <p class="lead">Three starting designs for a countertop wholesaler. Same content in each, different look and tone. Open each one, then pick a direction (or mix pieces from several).</p>
+  <div class="grid">
+    <a class="card" href="modern/">
+      <div class="thumb t1">Option A · Modern</div>
+      <div class="body"><h2>Clean &amp; modern</h2><p>Light, airy and minimal. Lets the stone photography do the talking. Suits a brand that wants to feel premium but approachable.</p></div>
+    </a>
+    <a class="card" href="industrial/">
+      <div class="thumb t2">Option B · Trade Yard</div>
+      <div class="body"><h2>Bold &amp; industrial</h2><p>Dark, high-contrast, straight to the point. Built around wholesale buyers: contractors, cabinet shops and fabricators.</p></div>
+    </a>
+    <a class="card" href="showroom/">
+      <div class="thumb t3">Option C · Showroom</div>
+      <div class="body"><h2>Warm &amp; elegant</h2><p>Editorial, magazine-style layout with soft marble tones. Good if designers and homeowners are a big part of the audience.</p></div>
+    </a>
+  </div>
+  <div class="note"><strong>Draft preview.</strong> Anything highlighted in yellow on the example pages is placeholder text (phone, address, hours, history, materials list) waiting on real details from the business.</div>
+</main>
+</body>
+</html>

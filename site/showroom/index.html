@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Counter Productions | Countertops, Wholesale</title>
+<meta name="description" content="Counter Productions: natural stone and quartz countertops at wholesale, for designers, builders and fabricators.">
+<style>
+  :root { --bg:#f6f1ea; --paper:#fffdf9; --ink:#2e2620; --muted:#7c6f63; --line:#e3d8ca; --gold:#a9824f; --deep:#3b302a;
+    --display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif; --sans: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.65; }
+  a { color:inherit; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
+  .ph { background:#fff3b0; outline:1px dashed #d4a800; padding:0 3px; border-radius:2px; color:#3d3200; font-style:normal; }
+  .draft { background:#fff3b0; color:#5b4a00; text-align:center; font-size:13px; padding:7px 12px; }
+  .draft a { font-weight:600; }
+
+  header .wrap { display:grid; grid-template-columns:1fr auto 1fr; align-items:center; padding-top:26px; padding-bottom:26px; }
+  header nav { display:flex; gap:28px; font-size:13px; letter-spacing:.14em; text-transform:uppercase; }
+  header nav a { text-decoration:none; color:var(--muted); }
+  header nav a:hover { color:var(--ink); }
+  header nav.r { justify-content:flex-end; }
+  .logo { text-align:center; text-decoration:none; font-family:var(--display); }
+  .logo b { display:block; font-weight:400; font-size:28px; letter-spacing:.06em; }
+  .logo small { display:block; font-size:10px; letter-spacing:.38em; text-transform:uppercase; color:var(--gold); margin-top:2px; }
+
+  .marble { background:
+      linear-gradient(118deg, transparent 30%, rgba(169,130,79,.28) 31%, transparent 33%),
+      linear-gradient(140deg, transparent 52%, rgba(120,100,85,.22) 53%, transparent 54.5%),
+      linear-gradient(62deg, transparent 64%, rgba(150,130,110,.2) 65%, transparent 66%),
+      linear-gradient(100deg, transparent 12%, rgba(169,130,79,.15) 13%, transparent 15%),
+      radial-gradient(ellipse at 25% 15%, #fffefb, #f2ebe1 55%, #e3d6c4); }
+  .hero { position:relative; margin:0 28px; border-radius:2px; min-height:620px; display:flex; align-items:center; justify-content:center; text-align:center; }
+  .hero .inner { max-width:720px; padding:60px 28px; }
+  .hero .kick { letter-spacing:.32em; text-transform:uppercase; font-size:12px; color:var(--gold); }
+  h1 { font-family:var(--display); font-weight:400; font-size:clamp(44px,6.4vw,84px); line-height:1.02; margin:18px 0 22px; }
+  h1 i { color:var(--gold); }
+  .hero p { font-size:19px; color:var(--muted); margin:0 auto 34px; max-width:540px; }
+  .btn { display:inline-block; text-decoration:none; font-size:13px; letter-spacing:.18em; text-transform:uppercase; padding:16px 30px; background:var(--deep); color:#fff; border:0; cursor:pointer; font-family:var(--sans); }
+  .btn.ghost { background:transparent; color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink); }
+  .hero .note { position:absolute; bottom:18px; right:18px; font-size:12px; }
+
+  section { padding:110px 0; }
+  .center { text-align:center; max-width:640px; margin:0 auto 60px; }
+  .kick { letter-spacing:.32em; text-transform:uppercase; font-size:12px; color:var(--gold); }
+  h2 { font-family:var(--display); font-weight:400; font-size:clamp(34px,4.2vw,52px); line-height:1.1; margin:12px 0 16px; }
+  .center p { color:var(--muted); margin:0; }
+
+  .intro { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+  .intro .pic { aspect-ratio:4/5; position:relative; }
+  .intro .pic .note { position:absolute; left:16px; bottom:16px; font-size:12px; }
+  .intro blockquote { font-family:var(--display); font-size:26px; line-height:1.4; margin:24px 0; padding-left:22px; border-left:2px solid var(--gold); }
+
+  .collection { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+  .tile { background:var(--paper); border:1px solid var(--line); }
+  .tile .sw { aspect-ratio:1; }
+  .tile div.t { padding:18px 18px 22px; }
+  .tile h3 { font-family:var(--display); font-weight:400; font-size:22px; margin:0 0 4px; }
+  .tile p { margin:0; font-size:14px; color:var(--muted); }
+  .sw-calacatta { background: linear-gradient(130deg,transparent 40%,rgba(169,130,79,.45) 41%,transparent 43%), linear-gradient(40deg,transparent 62%,rgba(110,110,110,.3) 63%,transparent 64%), #faf8f4; }
+  .sw-quartz { background: radial-gradient(circle at 70% 30%,#fff,#efe9e0 70%); }
+  .sw-granite { background:#6a5f56 radial-gradient(#2d2621 1px,transparent 1.5px) 0 0/6px 6px; }
+  .sw-quartzite { background: linear-gradient(100deg,#e0d6c8,#b8a993 30%,#ece4d8 55%,#a8977f 80%,#d9cdbc); }
+
+  .services { background:var(--deep); color:#efe6da; }
+  .services h2 { color:#fff; }
+  .services .center p { color:#bfae9b; }
+  .svc { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:#54463d; }
+  .svc div { background:var(--deep); padding:40px 34px; }
+  .svc h3 { font-family:var(--display); font-weight:400; font-size:24px; margin:0 0 10px; color:#fff; }
+  .svc p { margin:0; color:#bfae9b; font-size:15px; }
+
+  .visit { display:grid; grid-template-columns:1.1fr 1fr; gap:0; background:var(--paper); border:1px solid var(--line); }
+  .visit .info { padding:56px; }
+  .visit dl { margin:28px 0 0; }
+  .visit dt { font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--gold); margin-top:20px; }
+  .visit dd { margin:4px 0 0; font-family:var(--display); font-size:20px; }
+  .visit form { padding:56px; background:var(--bg); display:grid; gap:16px; }
+  label { font-size:11px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); display:block; margin-bottom:6px; }
+  input, select, textarea { width:100%; font:inherit; background:transparent; border:0; border-bottom:1px solid #c9b9a5; padding:10px 0; color:var(--ink); }
+  input:focus, select:focus, textarea:focus { outline:none; border-bottom-color:var(--gold); }
+  textarea { min-height:90px; resize:vertical; }
+
+  footer { text-align:center; padding:50px 0 60px; color:var(--muted); font-size:13px; letter-spacing:.06em; }
+  footer .logo b { font-size:22px; }
+
+  @media (max-width:900px) {
+    header .wrap { grid-template-columns:1fr; gap:14px; }
+    header nav { justify-content:center !important; gap:18px; }
+    header nav.l { display:none; }
+    .intro, .visit { grid-template-columns:1fr; gap:40px; }
+    .collection { grid-template-columns:1fr 1fr; }
+    .svc { grid-template-columns:1fr; }
+    .visit .info, .visit form { padding:34px; }
+    section { padding:70px 0; }
+    .hero { margin:0 12px; min-height:520px; }
+  }
+</style>
+</head>
+<body>
+<div class="draft">Draft design C · highlighted text is placeholder · <a href="../">see all options</a></div>
+
+<header>
+  <div class="wrap">
+    <nav class="l"><a href="#collection">Collection</a><a href="#about">About</a></nav>
+    <a class="logo" href="#"><b>COUNTER PRODUCTIONS</b><small>Stone · Quartz · Wholesale</small></a>
+    <nav class="r"><a href="#services">Services</a><a href="#visit">Visit</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero marble">
+    <div class="inner">
+      <div class="kick">Wholesale countertops</div>
+      <h1>Surfaces worth <i>gathering</i> around.</h1>
+      <p>Natural stone and quartz, chosen slab by slab and offered at wholesale to the designers, builders and fabricators who bring kitchens to life.</p>
+      <a class="btn" href="#visit">Book a slab viewing</a>
+      &nbsp; <a class="btn ghost" href="#collection">View the collection</a>
+    </div>
+    <span class="note ph">Swap in a full-width kitchen photo</span>
+  </div>
+
+  <section id="about">
+    <div class="wrap intro">
+      <div class="pic marble"><span class="note ph">Photo: owners / warehouse</span></div>
+      <div>
+        <div class="kick">Our story</div>
+        <h2>A wholesaler with a designer's eye.</h2>
+        <p class="ph">Placeholder story: how Counter Productions started, who runs it, and what makes them different. Ask your friend for two or three sentences in their own words.</p>
+        <blockquote>“Every slab is different. We help you find the one that's right for the room.”</blockquote>
+        <p style="color:var(--muted)"><span class="ph">— Owner name, Founder</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection" style="padding-top:0">
+    <div class="wrap">
+      <div class="center">
+        <div class="kick">The collection</div>
+        <h2>Stone for every space</h2>
+        <p><span class="ph">Sample collection. Replace with real slab names and photos.</span></p>
+      </div>
+      <div class="collection">
+        <div class="tile"><div class="sw sw-calacatta"></div><div class="t"><h3>Marble</h3><p>Timeless veining for islands and baths.</p></div></div>
+        <div class="tile"><div class="sw sw-quartz"></div><div class="t"><h3>Quartz</h3><p>Consistent, low-maintenance, endlessly versatile.</p></div></div>
+        <div class="tile"><div class="sw sw-granite"></div><div class="t"><h3>Granite</h3><p>Natural strength in deep, rich tones.</p></div></div>
+        <div class="tile"><div class="sw sw-quartzite"></div><div class="t"><h3>Quartzite</h3><p>Marble's beauty with exceptional durability.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="center">
+        <div class="kick">Working with us</div>
+        <h2>Wholesale, with a personal touch</h2>
+        <p>Trade accounts for professionals, with the guidance of a showroom.</p>
+      </div>
+      <div class="svc">
+        <div><h3>Designers</h3><p>Samples, slab holds and spec support so your vision makes it to install.</p></div>
+        <div><h3>Builders</h3><p>Reliable volume pricing and scheduled delivery for every phase.</p></div>
+        <div><h3>Fabricators</h3><p>Full slabs and remnants with honest grading and quick turnaround.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div class="info">
+        <div class="kick">Visit</div>
+        <h2>See the slabs in person</h2>
+        <p style="color:var(--muted)">Walk the warehouse with our team and tag your favorites.</p>
+        <dl>
+          <dt>Showroom &amp; warehouse</dt><dd class="ph">123 Example Rd, City, ST 00000</dd>
+          <dt>Phone</dt><dd class="ph">(555) 555-0100</dd>
+          <dt>Email</dt><dd class="ph">hello@counterproductionsonline.com</dd>
+          <dt>Hours</dt><dd class="ph">Mon–Fri 8–5 · Sat by appointment</dd>
+        </dl>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Placeholder form: not connected yet.');">
+        <div><label>Name</label><input required></div>
+        <div><label>Email</label><input type="email" required></div>
+        <div><label>Company (if trade)</label><input></div>
+        <div><label>I'm interested in</label><select><option>Opening a trade account</option><option>Booking a slab viewing</option><option>A quote for a project</option><option>Something else</option></select></div>
+        <div><label>Message</label><textarea></textarea></div>
+        <div><button class="btn" type="submit">Send</button> <small class="ph" style="margin-left:10px">Form not wired up yet</small></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="logo" href="#"><b>COUNTER PRODUCTIONS</b></a>
+  <p>© 2026 Counter Productions · counterproductionsonline.com</p>
+</footer>
+</body>
+</html>
